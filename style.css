@@ -1,0 +1,120 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: #1a1a1ae9;
+}
+h1{
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    color: white;
+}
+.Calculator{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border:#1a1a1ab0;
+    border-radius: 5%;
+    
+}
+.screen{
+    height:150px;
+    width:414px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+    flex-direction: column;
+    background-color: white;
+    margin-bottom: 10px;
+    padding: 0 15px;
+    border-radius: 8px;
+    font-size: 40px;
+}
+.expression {
+    font-size: 20px;
+    color: grey;
+}
+
+.current {
+    font-size: 40px;
+}
+.container{
+    height:300px;
+    display: grid;
+    grid-template-columns: repeat(4,100px);
+    justify-content: center;
+    align-items: center;
+    gap:6px;
+    
+}
+.press{
+    height:100px;
+    width: 100px;
+    font-size:25px;
+    color:black;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+#dil{
+    background-color: rgba(255, 255, 255, 0.859);
+}
+#dil:hover{
+    background-color: rgba(250, 250, 250, 0.781);
+    transform: translateY(-2px);
+}
+.press:hover{
+    background-color: rgba(250, 250, 250, 0.781);
+    transform: translateY(-2px);
+}
+/* Mobile Responsiveness */
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin: 15px 0;
+    }
+
+    .Calculator {
+        width: 100%;
+        max-width: 360px;
+        margin: 0 auto;
+    }
+
+    .screen {
+        width: 100%;
+        height: 110px;
+        padding: 0 12px;
+        overflow: hidden;
+    }
+
+    .expression {
+        font-size: 16px;
+    }
+
+    .current {
+        font-size: 32px;
+        word-break: break-all;
+    }
+
+    .container {
+        width: 100%;
+        height: auto;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+    }
+
+    .press {
+        width: 100%;
+        height: 70px;
+        font-size: 20px;
+    }
+}
